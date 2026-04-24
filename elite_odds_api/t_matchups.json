@@ -1,0 +1,5074 @@
+[
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627359430,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Argentina",
+      "id": 210697,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 29,
+      "matchupCountSE": 29,
+      "name": "Argentina - Liga Pro",
+      "sequence": 5,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626948529,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Talleres de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Boca Juniors",
+          "order": 1,
+          "state": {
+            "corners": 3,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626948529,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Talleres de Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Boca Juniors",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 37874,
+    "startTime": "2026-04-02T23:30:00Z",
+    "state": {
+      "minutes": 10,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 20,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085177
+  },
+  {
+    "ageLimit": 18,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627345810,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 18,
+      "featureOrder": -1,
+      "group": "Argentina",
+      "id": 226450,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 0,
+      "name": "Argentina - Liga Pro Reserves",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038056,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Central Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Huracan",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627038056,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Central Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Huracan",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:44Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:39:43Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "closed"
+      }
+    ],
+    "rotation": 2194,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 41,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 3,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659079038
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627395908,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 217845,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Brazil - Tocantinense",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627084752,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Uniao TO",
+          "order": 0,
+          "state": {
+            "corners": 5,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Tocantinopolis",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627084752,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Uniao TO",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Tocantinopolis",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:51Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 6390,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 35,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 3,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627340359,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Guatemala",
+      "id": 2088,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 2,
+      "matchupCountSE": 2,
+      "name": "Guatemala - Liga Nacional",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626937325,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Comunicaciones",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 6
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Deportivo Mixco",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1626937325,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Comunicaciones",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Deportivo Mixco",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:02:57Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "closed"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 40800,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 35,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627425422,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201656,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "New Zealand - Southern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627382205,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Ferrymead Bays",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 0,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Cashmere Technical",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 4,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627382205,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Ferrymead Bays",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Cashmere Technical",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 4
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 4
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:55Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 7902,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 38,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627403322,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Ecuador",
+      "id": 197248,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Ecuador - Serie B",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627071785,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "El Nacional",
+          "order": 0,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Cuenca Juniors",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627071785,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "El Nacional",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Cuenca Juniors",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:01:15Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:01:15Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 1802,
+    "startTime": "2026-04-03T00:00:00Z",
+    "state": {
+      "minutes": 41,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 6,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659082957
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627340354,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Guatemala",
+      "id": 2088,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 2,
+      "matchupCountSE": 2,
+      "name": "Guatemala - Liga Nacional",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626937325,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Comunicaciones",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 6
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Deportivo Mixco",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1626937325,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Comunicaciones",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Deportivo Mixco",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:02:57Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "closed"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:44:04Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "closed"
+      }
+    ],
+    "rotation": 40800,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 35,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 19,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627345813,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 19,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 210902,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 0,
+      "name": "Brazil - Brasileiro U20",
+      "sequence": 9,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038141,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Vitoria",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Juventude",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627038141,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Vitoria",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Juventude",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:38Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 49094,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 37,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084852
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": false,
+    "hasAltTotal": false,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627346971,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Colombia",
+      "id": 72425,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Colombia - Primera A Corners",
+      "sequence": 7,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "both",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626898440,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Jaguares de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Millonarios",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:20:00Z",
+      "state": {}
+    },
+    "parentId": 1626898440,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Jaguares de Cordoba (Corners)",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 2
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 2
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Millonarios (Corners)",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 4
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 4
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      },
+      {
+        "cutoffAt": "2026-04-03T03:20:25Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      }
+    ],
+    "rotation": 2926,
+    "startTime": "2026-04-02T23:20:00Z",
+    "state": {
+      "minutes": 18,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 8,
+    "type": "matchup",
+    "units": "Corners",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349517,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 6310,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 2,
+      "matchupCountSE": 2,
+      "name": "Brazil - Serie A Corners",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "both",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712551,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Bragantino",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Flamengo",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712551,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Bragantino (Corners)",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Flamengo (Corners)",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 23766,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 16,
+    "type": "matchup",
+    "units": "Corners",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627427014,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 218519,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Brazil - Sul-Matogrossense",
+      "sequence": 13,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627085795,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Operario MS",
+          "order": 0,
+          "state": {
+            "corners": 5,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Bataguassu",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:30:00Z",
+      "state": {}
+    },
+    "parentId": 1627085795,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Operario MS",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Bataguassu",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:45:28Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 7588,
+    "startTime": "2026-04-02T23:30:00Z",
+    "state": {
+      "minutes": 9,
+      "state": 2
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084320
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627359432,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Argentina",
+      "id": 210705,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Argentina - Liga Pro Corners",
+      "sequence": 5,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "both",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626948529,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Talleres de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Boca Juniors",
+          "order": 1,
+          "state": {
+            "corners": 3,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626948529,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Talleres de Cordoba (Corners)",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 2
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 2
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Boca Juniors (Corners)",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 3
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 3
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      },
+      {
+        "cutoffAt": "2026-04-03T03:30:20Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      }
+    ],
+    "rotation": 37874,
+    "startTime": "2026-04-02T23:30:00Z",
+    "state": {
+      "minutes": 10,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 8,
+    "type": "matchup",
+    "units": "Corners",
+    "version": 659085177
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627340353,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Venezuela",
+      "id": 5596,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "Venezuela - Primera Division",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627116801,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Deportivo La Guaira",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 5
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Carabobo",
+          "order": 1,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627116801,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Deportivo La Guaira",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Carabobo",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:00:31Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:43:10Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "closed"
+      }
+    ],
+    "rotation": 36788,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 34,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659082682
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627395909,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201656,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "New Zealand - Southern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038152,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Coastal Spirit",
+          "order": 0,
+          "state": {
+            "corners": 7,
+            "score": 2,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Selwyn United",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 1,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T22:57:00Z",
+      "state": {}
+    },
+    "parentId": 1627038152,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Coastal Spirit",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 2
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 2
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Selwyn United",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:57:25Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 49718,
+    "startTime": "2026-04-02T22:57:00Z",
+    "state": {
+      "minutes": 44,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 2,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659083403
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627427013,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 218519,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Brazil - Sul-Matogrossense",
+      "sequence": 13,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627085795,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Operario MS",
+          "order": 0,
+          "state": {
+            "corners": 5,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Bataguassu",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:30:00Z",
+      "state": {}
+    },
+    "parentId": 1627085795,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Operario MS",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Bataguassu",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:45:28Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T00:25:44Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": false,
+        "hasTotal": true,
+        "period": 1,
+        "status": "closed"
+      }
+    ],
+    "rotation": 7588,
+    "startTime": "2026-04-02T23:30:00Z",
+    "state": {
+      "minutes": 9,
+      "state": 2
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659080281
+  },
+  {
+    "ageLimit": 18,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627345814,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 18,
+      "featureOrder": -1,
+      "group": "Argentina",
+      "id": 226450,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 0,
+      "name": "Argentina - Liga Pro Reserves",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038056,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Central Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Huracan",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627038056,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Central Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Huracan",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:44Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 2194,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 41,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 3,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084852
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627405230,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201658,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 6,
+      "matchupCountSE": 6,
+      "name": "New Zealand - Northern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626949265,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Fencibles United",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 1,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Melville United",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626949265,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Fencibles United",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Melville United",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:32:37Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:32:37Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 54882,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 10,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 10,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084566
+  },
+  {
+    "ageLimit": 19,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627345809,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 19,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 210902,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 0,
+      "name": "Brazil - Brasileiro U20",
+      "sequence": 9,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038141,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Vitoria",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Juventude",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627038141,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Vitoria",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Juventude",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:38Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:42:14Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 49094,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 37,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659079438
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627403323,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Ecuador",
+      "id": 197248,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Ecuador - Serie B",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627071785,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "El Nacional",
+          "order": 0,
+          "state": {
+            "corners": 1,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Cuenca Juniors",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627071785,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "El Nacional",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Cuenca Juniors",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:01:15Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:01:15Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 1802,
+    "startTime": "2026-04-03T00:00:00Z",
+    "state": {
+      "minutes": 41,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084728
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627425417,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201656,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "New Zealand - Southern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627382205,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Ferrymead Bays",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 0,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Cashmere Technical",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 4,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627382205,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Ferrymead Bays",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Cashmere Technical",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 4
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 4
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:55Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:42:25Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 7902,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 38,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 4,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627359428,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Argentina",
+      "id": 210697,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 29,
+      "matchupCountSE": 29,
+      "name": "Argentina - Liga Pro",
+      "sequence": 5,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626948529,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Talleres de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Boca Juniors",
+          "order": 1,
+          "state": {
+            "corners": 3,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626948529,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Talleres de Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Boca Juniors",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T00:10:49Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 37874,
+    "startTime": "2026-04-02T23:30:00Z",
+    "state": {
+      "minutes": 10,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659078823
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627346968,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Colombia",
+      "id": 5591,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 9,
+      "matchupCountSE": 9,
+      "name": "Colombia - Primera A",
+      "sequence": 7,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626898440,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Jaguares de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Millonarios",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:20:00Z",
+      "state": {}
+    },
+    "parentId": 1626898440,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Jaguares de Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Millonarios",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:20:25Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T00:02:39Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": false,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 2926,
+    "startTime": "2026-04-02T23:20:00Z",
+    "state": {
+      "minutes": 18,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084127
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627395906,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 217845,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 1,
+      "matchupCountSE": 1,
+      "name": "Brazil - Tocantinense",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627084752,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Uniao TO",
+          "order": 0,
+          "state": {
+            "corners": 5,
+            "score": 1,
+            "yellowCards": 2
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Tocantinopolis",
+          "order": 1,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627084752,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Uniao TO",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Tocantinopolis",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:59:51Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:44:01Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 6390,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 35,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 3,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084728
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349505,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 1834,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 76,
+      "matchupCountSE": 76,
+      "name": "Brazil - Serie A",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712550,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Palmeiras",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Gremio",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712550,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Palmeiras",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Gremio",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 23762,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 10,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084127
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349514,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 6310,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 2,
+      "matchupCountSE": 2,
+      "name": "Brazil - Serie A Corners",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "both",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712550,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Palmeiras",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Gremio",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712550,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Palmeiras (Corners)",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Gremio (Corners)",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 23762,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 16,
+    "type": "matchup",
+    "units": "Corners",
+    "version": 659085177
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349507,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 1834,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 76,
+      "matchupCountSE": 76,
+      "name": "Brazil - Serie A",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712550,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Palmeiras",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Gremio",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712550,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Palmeiras",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Gremio",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:20Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 23762,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 11,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085177
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627346969,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Colombia",
+      "id": 5591,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 9,
+      "matchupCountSE": 9,
+      "name": "Colombia - Primera A",
+      "sequence": 7,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626898440,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Jaguares de Cordoba",
+          "order": 0,
+          "state": {
+            "corners": 2,
+            "score": 1,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Millonarios",
+          "order": 1,
+          "state": {
+            "corners": 4,
+            "score": 0,
+            "yellowCards": 1
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:20:00Z",
+      "state": {}
+    },
+    "parentId": 1626898440,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Jaguares de Cordoba",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Millonarios",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:20:25Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 2926,
+    "startTime": "2026-04-02T23:20:00Z",
+    "state": {
+      "minutes": 18,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084821
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349511,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 1834,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 76,
+      "matchupCountSE": 76,
+      "name": "Brazil - Serie A",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712551,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Bragantino",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Flamengo",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712551,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Bragantino",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Flamengo",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 1
+          },
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      }
+    ],
+    "rotation": 23766,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 22,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659085077
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627395907,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201656,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "New Zealand - Southern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627038152,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Coastal Spirit",
+          "order": 0,
+          "state": {
+            "corners": 7,
+            "score": 2,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Selwyn United",
+          "order": 1,
+          "state": {
+            "corners": 1,
+            "score": 1,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T22:57:00Z",
+      "state": {}
+    },
+    "parentId": 1627038152,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Coastal Spirit",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 2
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 2
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Selwyn United",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T02:57:25Z",
+        "hasMoneyline": false,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-02T23:38:47Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "closed"
+      }
+    ],
+    "rotation": 49718,
+    "startTime": "2026-04-02T22:57:00Z",
+    "state": {
+      "minutes": 44,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 2,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659083403
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627405226,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "New Zealand",
+      "id": 201658,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 6,
+      "matchupCountSE": 6,
+      "name": "New Zealand - Northern League",
+      "sequence": 12,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626949265,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Fencibles United",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 1,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Melville United",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 1
+            },
+            {
+              "period": 0
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626949265,
+    "parlayRestriction": "forbidden",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Fencibles United",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Melville United",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:32:37Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:32:37Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 54882,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 10,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 10,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084497
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627340358,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Venezuela",
+      "id": 5596,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 3,
+      "matchupCountSE": 3,
+      "name": "Venezuela - Primera Division",
+      "sequence": 10,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "live_delay",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1627116801,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Deportivo La Guaira",
+          "order": 0,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 5
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Carabobo",
+          "order": 1,
+          "state": {
+            "corners": 3,
+            "score": 1,
+            "yellowCards": 3
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-02T23:00:00Z",
+      "state": {}
+    },
+    "parentId": 1627116801,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Deportivo La Guaira",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Carabobo",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 1
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 1
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T03:00:31Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": null,
+        "period": 1,
+        "status": "settled"
+      }
+    ],
+    "rotation": 36788,
+    "startTime": "2026-04-02T23:00:00Z",
+    "state": {
+      "minutes": 34,
+      "state": 3
+    },
+    "status": "started",
+    "totalMarketCount": 5,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084954
+  },
+  {
+    "ageLimit": 0,
+    "altTeaser": false,
+    "featureOrder": -1,
+    "hasAltSpread": true,
+    "hasAltTotal": true,
+    "hasBetshare": false,
+    "hasLive": true,
+    "hasMarkets": true,
+    "id": 1627349508,
+    "isBetshareEnabled": false,
+    "isFeatured": false,
+    "isHighlighted": false,
+    "isLive": true,
+    "isPromoted": false,
+    "league": {
+      "ageLimit": 0,
+      "featureOrder": -1,
+      "group": "Brazil",
+      "id": 1834,
+      "isFeatured": false,
+      "isHidden": false,
+      "isPromoted": false,
+      "isSticky": false,
+      "matchupCount": 76,
+      "matchupCountSE": 76,
+      "name": "Brazil - Serie A",
+      "sequence": 4,
+      "sport": {
+        "featureOrder": 0,
+        "id": 29,
+        "isFeatured": true,
+        "isHidden": false,
+        "isSticky": false,
+        "matchupCount": 1272,
+        "matchupCountSE": 1248,
+        "name": "Soccer",
+        "primaryMarketType": "moneyline"
+      }
+    },
+    "liveMode": "danger_zone",
+    "parent": {
+      "hasMarkets": false,
+      "id": 1626712551,
+      "isLive": false,
+      "participants": [
+        {
+          "alignment": "home",
+          "name": "Bragantino",
+          "order": 0,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        },
+        {
+          "alignment": "away",
+          "name": "Flamengo",
+          "order": 1,
+          "state": {
+            "corners": 0,
+            "score": 0,
+            "yellowCards": 0
+          },
+          "stats": [
+            {
+              "period": 0
+            },
+            {
+              "period": 1
+            }
+          ]
+        }
+      ],
+      "startTime": "2026-04-03T00:30:00Z",
+      "state": {}
+    },
+    "parentId": 1626712551,
+    "parlayRestriction": "unique_matchups",
+    "participants": [
+      {
+        "alignment": "home",
+        "name": "Bragantino",
+        "order": 0,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      },
+      {
+        "alignment": "away",
+        "name": "Flamengo",
+        "order": 1,
+        "state": {
+          "redCards": 0,
+          "score": 0
+        },
+        "stats": [
+          {
+            "period": 0,
+            "redCards": 0,
+            "score": 0
+          },
+          {
+            "period": 1
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 0,
+        "status": "open"
+      },
+      {
+        "cutoffAt": "2026-04-03T04:30:08Z",
+        "hasMoneyline": true,
+        "hasSpread": true,
+        "hasTeamTotal": true,
+        "hasTotal": true,
+        "period": 1,
+        "status": "open"
+      }
+    ],
+    "rotation": 23766,
+    "startTime": "2026-04-03T00:30:00Z",
+    "state": {
+      "minutes": 12,
+      "state": 1
+    },
+    "status": "started",
+    "totalMarketCount": 10,
+    "type": "matchup",
+    "units": "Regular",
+    "version": 659084127
+  }
+]

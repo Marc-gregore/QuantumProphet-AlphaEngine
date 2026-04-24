@@ -1,0 +1,7 @@
+{
+    "Germany W": {"status": "High", "reason": "MOCK: News Detectée", "type": "Injury", "last_update": "2026-04-12T22:30:00"},
+    "Poland W": {"status": "Warning", "reason": "MOCK: Rotation", "type": "News", "last_update": "2026-04-12T22:30:00"},
+    "Curaçao W": {"status": "High", "reason": "MOCK: News Opti", "type": "News", "last_update": "2026-04-12T22:30:00"},
+    "Armenia W": {"status": "High", "reason": "MOCK: Syndicate Alert", "type": "Syndicate", "last_update": "2026-04-12T22:30:00"},
+    "Bulgaria W": {"status": "Critical", "reason": "MOCK: Match Fix Alert (Simulated)", "type": "Syndicate", "last_update": "2026-04-12T22:30:00"}
+}vas y

@@ -1,0 +1,45 @@
+services:
+  # ============================================================
+  # BACKEND: FastAPI / Uvicorn
+  # ============================================================
+  - type: web
+    name: valuebet-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    plan: starter  # Upgrade to 'standard' for more CPU/RAM
+    healthCheckPath: /api/matches
+    envVars:
+      # ---- API Football Keys (Data + Stats) ----
+      - key: API_FOOTBALL_KEYS
+        sync: false  # Set manually in Render Dashboard
+      # ---- Odds API Keys (Market Odds) ----
+      - key: ODDS_API_KEYS
+        sync: false
+      # ---- Football Data Keys ----
+      - key: FOOTBALL_DATA_KEYS
+        sync: false
+      # ---- Telegram ----
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      # ---- Trading Bot (Robinhood) ----
+      - key: RH_USERNAME
+        sync: false
+      - key: RH_PASSWORD
+        sync: false
+      - key: RH_TOTP_SECRET
+        sync: false
+      - key: PAPER_TRADING_MODE
+        value: "True"
+      # ---- Environment ----
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+
+  # ============================================================
+  # FRONTEND: Next.js (via Vercel is preferred, but can run here)
+  # ============================================================
+  # frontend is deployed separately on Vercel
+  # Just ensure NEXT_PUBLIC_API_URL points to the Render backend URL

@@ -1,0 +1,8 @@
+https://guest.api.arcadia.pinnacle.com/0.1/sports/29/markets/highlighted/straight?primaryOnly=false
+https://guest.api.arcadia.pinnacle.com/0.1/leagues/29/markets/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626180286/markets/related/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626186258/markets/related/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626714639/markets/related/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626714638/markets/related/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626714730/markets/related/straight
+https://guest.api.arcadia.pinnacle.com/0.1/matchups/1626712566/markets/related/straight

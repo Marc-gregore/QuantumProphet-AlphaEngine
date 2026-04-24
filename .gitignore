@@ -1,0 +1,55 @@
+# Configuration d'Environnement
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.example
+
+# Python & Dépendances
+venv/
+.venv/
+env/
+active/
+bin/
+include/
+lib/
+share/
+pyvenv.cfg
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Bases de données & Persistence locale
+*.db
+*.sqlite3
+valuebet_cache.db
+predictions_history.json
+trade_log.json
+ml_dataset.csv
+tactical_dna.json
+
+# Logs & Fichiers Temporaires
+*.log
+tmp/
+temp/
+test_out.txt
+*.pkl
+*.joblib
+
+# Frontend & Distribution
+node_modules/
+.next/
+out/
+build/
+dist/
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

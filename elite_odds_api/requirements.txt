@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+playwright
+playwright-stealth
+httpx
+typing-extensions
+python-multipart
