@@ -3,7 +3,7 @@ echo Starting ValueBet AI Backend and Frontend...
 echo Please wait about 10 seconds for the servers to initialize.
 echo The application will open in your default browser automatically.
 
-cd /d C:\Users\dumay\ValueBet_Project
+cd /d %~dp0
 
 REM Start the fastAPI backend in the background using pythonw (no console window)
 cd backend
